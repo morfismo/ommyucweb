@@ -21,10 +21,8 @@ Se registran hasta **3 alumnos por grado**, con la única excepción de que si h
   Para poder clasificar en esta etapa, cada alumno debe haber sido registrado en la primera etapa.
 
   Al cierre del registro se hará un cotejo de las listas y únicamente los alumnos que estén en ambas aparecerán en las listas de la tercera etapa.
-
-En otras palabras, *no se considerarán como válidos registros de alumnos que no hayan presentado o no hayan sido seleccionados en la etapa previa.*
-
 {{< /callout >}}
 
+En otras palabras, *no se considerarán como válidos registros de alumnos que no hayan presentado o no hayan sido seleccionados en la etapa previa.*
 
 {{< hextra/hero-button text="REGISTRAR ALUMNOS" link="https://zona.ommyuc.org" >}}
