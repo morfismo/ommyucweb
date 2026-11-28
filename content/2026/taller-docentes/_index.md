@@ -23,7 +23,7 @@ Los demás exámenes se pueden encontrar en la sección correspondiente de esta 
 
 * **Sesión 3** - Concluimos el taller con una sesión destinada a problemas sobre múltiplos
 
-* {{< badge color="blue" link="Sesión2-Problemas.pdf"  content="Problemas sobre múltiplos" icon="document-text" >}} 
+* {{< badge color="blue" link="Sesión3-Problemas.pdf"  content="Problemas sobre múltiplos" icon="document-text" >}} 
 
 == Portafolio de evidencias
 Para obtener la constancia de participación, es necesario completar el portafolio de evidencias A MÁS TARDAR EL 5 DE DICIEMBRE.
