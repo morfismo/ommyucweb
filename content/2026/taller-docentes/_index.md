@@ -9,7 +9,7 @@ toc: false
 
 El taller **"Resolución de problemas para competencias estatales de matemáticas"** se impartió los sábados 14, 21 y 28 de noviembre a docentes del Estado de Yucatán
 
-== Materiales
+## Materiales
 
 * **Sesión 1** - En la primera sesión se resolvieron los exámenes que se aplicaron en las semanas previas a los estudiantes de primaria y secundaria, y se identificaron tipos de problemas que aparecen de forma recurrente.
 
@@ -25,7 +25,8 @@ Los demás exámenes se pueden encontrar en la sección correspondiente de esta 
 
 * {{< badge color="blue" link="Sesión3-Problemas.pdf"  content="Problemas sobre múltiplos" icon="document-text" >}} 
 
-== Portafolio de evidencias
+## Portafolio de evidencias
+
 Para obtener la constancia de participación, es necesario completar el portafolio de evidencias A MÁS TARDAR EL 5 DE DICIEMBRE.
 
 Enviar al correo  ommyuc@gmail.com  un correo con el encabezado "Taller - Portafolio - Nombre Apellido" que contenga un archivo de word con la información:
